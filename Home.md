@@ -1,4 +1,3 @@
-Welcome to the BenchToBrain.github.io wiki!
 <!DOCTYPE html>
 <html lang="en">
 <head>
