@@ -1,59 +1,5 @@
 <!DOCTYPE html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bench to Brain</title>
-  <style>
-    body {
-      font-family: "Helvetica Neue", sans-serif;
-      margin: 0;
-      background-color: #f9f9f9;
-      color: #2c3e50;
-    }
-    header {
-      background-color: #2c3e50;
-      color: #ecf0f1;
-      padding: 2rem 1rem;
-      text-align: center;
-    }
-    header h1 {
-      margin: 0;
-      font-size: 2.5rem;
-    }
-    header p {
-      font-style: italic;
-      font-size: 1.2rem;
-    }
-    nav {
-      background-color: #34495e;
-      text-align: center;
-      padding: 1rem;
-    }
-    nav a {
-      color: #ecf0f1;
-      margin: 0 1rem;
-      text-decoration: none;
-      font-weight: bold;
-    }
-    main {
-      padding: 2rem;
-      max-width: 800px;
-      margin: auto;
-    }
-    section {
-      margin-bottom: 3rem;
-    }
-    h2 {
-      color: #2c3e50;
-    }
-    footer {
-      background-color: #2c3e50;
-      color: #ecf0f1;
-      text-align: center;
-      padding: 1rem;
-      font-size: 0.9rem;
-    }
   </style>
 </head>
 <body>
